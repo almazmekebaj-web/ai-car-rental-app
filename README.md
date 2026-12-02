@@ -19,3 +19,7 @@
 6. Жүйе броньды растап, клиентке электрондық келісімшарт пен push-хабарлама жібереді.
 7. Автопарк менеджері көліктерді қосады, өңдейді және олардың бос/бос емес күйін басқарады.
 8. Жүйе әкімшісі пайдаланушыларды, броньдарды және төлемдер бойынша есептерді қарайды.
+
+## Құжаттама
+- [Activity: автокөлікті броньдау](docs/analysis/activity-book-car.png) ([.drawio](docs/analysis/activity-book-car.drawio))
+- [Sequence: автокөлікті броньдау](docs/analysis/sequence-book-car.png) ([.drawio](docs/analysis/sequence-book-car.drawio))
