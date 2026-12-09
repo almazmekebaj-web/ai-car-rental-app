@@ -10,6 +10,8 @@
 - Автопарк менеджері
 - Жүйе әкімшісі
 
+Сыртқы жүйе: **Төлем шлюзі** (банк) — клиенттің картасынан онлайн төлемді өңдейді.
+
 ## Талаптар
 1. Клиент телефон нөмірі арқылы тіркеліп, жүйеге кіреді және жүргізуші куәлігінің суретін жүктейді.
 2. Клиент жалға алу күні, уақыты және орны бойынша бос көліктерді іздейді.
@@ -23,3 +25,21 @@
 ## Құжаттама
 - [Activity: автокөлікті броньдау](docs/analysis/activity-book-car.png) ([.drawio](docs/analysis/activity-book-car.drawio))
 - [Sequence: автокөлікті броньдау](docs/analysis/sequence-book-car.png) ([.drawio](docs/analysis/sequence-book-car.drawio))
+- [DFD: контекстік диаграмма](docs/analysis/dfd-context.png) ([.drawio](docs/analysis/dfd-context.drawio))
+- [DFD: 0-деңгей](docs/analysis/dfd-level0.png) ([.drawio](docs/analysis/dfd-level0.drawio))
+- [DFD: 1-деңгей, 2.0 «Көлікті броньдау»](docs/analysis/dfd-level1.png) ([.drawio](docs/analysis/dfd-level1.drawio))
+- [ERD: деректер моделі](docs/database/erd.png) ([.drawio](docs/database/erd.drawio))
+- [SQL: кестелер, тестілік деректер және сұраныстар](docs/database/schema.sql)
+- [SQL сұраныстарының нәтижесі (db-fiddle, PostgreSQL 16)](docs/database/query-results.png)
+
+## Деректер моделі
+DFD сыртқы объектілері README-дегі пайдаланушылармен (Клиент, Автопарк менеджері, Жүйе әкімшісі) және сыртқы жүйемен (Төлем шлюзі) сәйкес келеді. 1-деңгейде Sequence диаграммасындағы броньдау сценарийі (2.0 процесі) толық ашылған.
+
+| DFD деректер қоймасы | ERD мәні / SQL кестесі |
+|---|---|
+| D1 Клиенттер | `clients` |
+| D2 Төлемдер | `payments` |
+| D3 Броньдар | `bookings` |
+| D4 Көліктер | `cars` |
+
+Қосымша кестелер: `locations` (жалға беру орындары, 1:N `cars`), `features` (көлік жабдықтары) және `car_features` — `cars` пен `features` арасындағы M:N байланыстың аралық кестесі.
