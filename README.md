@@ -61,6 +61,29 @@ DFD сыртқы объектілері README-дегі пайдаланушыл
 - [07 Автопаркті басқару (менеджер)](docs/ui/screens/07-fleet.png) ([.drawio](docs/ui/screens/07-fleet.drawio))
 - [Қолданушылық бағалау](docs/ui/evaluation.md)
 
+### Навигация диаграммасы
+<a href="docs/ui/navigation.png"><img src="docs/ui/navigation.png" alt="Навигация диаграммасы" width="100%"></a>
+
+### Экрандар
+<table>
+<tr>
+<td align="center" width="50%"><b>01 Тіркелу / Кіру · Т1</b><br><a href="docs/ui/screens/01-login.png"><img src="docs/ui/screens/01-login.png" width="400" alt="01 Тіркелу / Кіру · Т1"></a></td>
+<td align="center" width="50%"><b>02 Көлік іздеу · Т2, Т3</b><br><a href="docs/ui/screens/02-home.png"><img src="docs/ui/screens/02-home.png" width="400" alt="02 Көлік іздеу · Т2, Т3"></a></td>
+</tr>
+<tr>
+<td align="center" width="50%"><b>03 Бос көліктер · Т2, Т3, Т4</b><br><a href="docs/ui/screens/03-cars.png"><img src="docs/ui/screens/03-cars.png" width="400" alt="03 Бос көліктер · Т2, Т3, Т4"></a></td>
+<td align="center" width="50%"><b>04 Броньдау және төлем · Т4, Т5</b><br><a href="docs/ui/screens/04-booking.png"><img src="docs/ui/screens/04-booking.png" width="400" alt="04 Броньдау және төлем · Т4, Т5"></a></td>
+</tr>
+<tr>
+<td align="center" width="50%"><b>04-error Төлем өтпеді · Т5</b><br><a href="docs/ui/screens/04-booking-error.png"><img src="docs/ui/screens/04-booking-error.png" width="400" alt="04-error Төлем өтпеді · Т5"></a></td>
+<td align="center" width="50%"><b>05 Бронь расталды · Т6</b><br><a href="docs/ui/screens/05-confirmation.png"><img src="docs/ui/screens/05-confirmation.png" width="400" alt="05 Бронь расталды · Т6"></a></td>
+</tr>
+<tr>
+<td align="center" width="50%"><b>06 Менің броньдарым · Т6</b><br><a href="docs/ui/screens/06-my-bookings.png"><img src="docs/ui/screens/06-my-bookings.png" width="400" alt="06 Менің броньдарым · Т6"></a></td>
+<td align="center" width="50%"><b>07 Автопаркті басқару · Т7</b><br><a href="docs/ui/screens/07-fleet.png"><img src="docs/ui/screens/07-fleet.png" width="400" alt="07 Автопаркті басқару · Т7"></a></td>
+</tr>
+</table>
+
 ### Түстер
 Барлығы 5 түс (ақ фоннан басқа). `schema.sql` ішіндегі әр күй мәнінің өз түсі бар:
 
